@@ -1,0 +1,130 @@
+import type { Skill, Project, Experience, NavItem } from '@/types';
+
+export const navItems: NavItem[] = [
+  { label: 'Home', href: '#home' },
+  { label: 'About', href: '#about' },
+  { label: 'Skills', href: '#skills' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Experience', href: '#experience' },
+  { label: 'Contact', href: '#contact' },
+];
+
+export const skills: Skill[] = [
+  { name: 'React', level: 95, category: 'frontend' },
+  { name: 'TypeScript', level: 90, category: 'frontend' },
+  { name: 'Next.js', level: 88, category: 'frontend' },
+  { name: 'Tailwind CSS', level: 92, category: 'frontend' },
+  { name: 'Vue.js', level: 78, category: 'frontend' },
+  { name: 'Node.js', level: 85, category: 'backend' },
+  { name: 'Python', level: 80, category: 'backend' },
+  { name: 'GraphQL', level: 75, category: 'backend' },
+  { name: 'PostgreSQL', level: 82, category: 'backend' },
+  { name: 'Redis', level: 70, category: 'backend' },
+  { name: 'Docker', level: 78, category: 'tools' },
+  { name: 'AWS', level: 72, category: 'tools' },
+  { name: 'Git', level: 93, category: 'tools' },
+  { name: 'Figma', level: 76, category: 'tools' },
+  { name: 'Jest', level: 80, category: 'tools' },
+];
+
+export const projects: Project[] = [
+  {
+    id: 1,
+    title: 'AI Content Dashboard',
+    description: 'A full-stack dashboard for managing AI-generated content with real-time analytics, team collaboration features, and automated publishing workflows.',
+    tags: ['React', 'TypeScript', 'Node.js', 'OpenAI', 'PostgreSQL'],
+    liveUrl: '#',
+    githubUrl: '#',
+    featured: true,
+    color: '#6366f1',
+  },
+  {
+    id: 2,
+    title: 'E-Commerce Platform',
+    description: 'A modern e-commerce solution built with Next.js and Stripe integration, featuring server-side rendering, dynamic routing, and a custom CMS.',
+    tags: ['Next.js', 'Stripe', 'Tailwind', 'Prisma'],
+    liveUrl: '#',
+    githubUrl: '#',
+    featured: true,
+    color: '#8b5cf6',
+  },
+  {
+    id: 3,
+    title: 'Real-time Collaboration Tool',
+    description: 'A collaborative whiteboard application with WebSocket support, allowing teams to brainstorm and design together in real time.',
+    tags: ['React', 'WebSockets', 'Canvas API', 'Express'],
+    liveUrl: '#',
+    githubUrl: '#',
+    featured: true,
+    color: '#06b6d4',
+  },
+  {
+    id: 4,
+    title: 'DevOps Monitoring Suite',
+    description: 'An infrastructure monitoring tool with custom alerting, log aggregation, and beautiful performance dashboards.',
+    tags: ['Vue.js', 'Python', 'Docker', 'Grafana'],
+    liveUrl: '#',
+    githubUrl: '#',
+    featured: false,
+    color: '#10b981',
+  },
+  {
+    id: 5,
+    title: 'Crypto Portfolio Tracker',
+    description: 'A responsive portfolio tracker for cryptocurrencies with live price feeds, historical charts, and portfolio analytics.',
+    tags: ['React', 'Chart.js', 'REST APIs', 'Redux'],
+    liveUrl: '#',
+    githubUrl: '#',
+    featured: false,
+    color: '#f59e0b',
+  },
+  {
+    id: 6,
+    title: 'Open Source CLI Tool',
+    description: 'A developer productivity CLI written in Python that automates repetitive workflows, scaffolding, and deployment tasks.',
+    tags: ['Python', 'CLI', 'GitHub Actions', 'PyPI'],
+    liveUrl: '#',
+    githubUrl: '#',
+    featured: false,
+    color: '#ec4899',
+  },
+];
+
+export const experiences: Experience[] = [
+  {
+    id: 1,
+    role: 'Senior Full-Stack Engineer',
+    company: 'TechVision Inc.',
+    period: '2022 – Present',
+    description: [
+      'Led the architecture and development of a multi-tenant SaaS platform serving 50k+ users.',
+      'Reduced API response times by 40% through database query optimization and caching strategies.',
+      'Mentored a team of 5 junior engineers and conducted code reviews to ensure quality.',
+    ],
+    tech: ['React', 'Node.js', 'PostgreSQL', 'AWS', 'Redis'],
+  },
+  {
+    id: 2,
+    role: 'Frontend Engineer',
+    company: 'Pixel & Code Studio',
+    period: '2020 – 2022',
+    description: [
+      'Built and maintained multiple client-facing web applications with a focus on performance.',
+      'Implemented a custom component library used across 12+ projects, improving dev velocity by 30%.',
+      'Collaborated with designers to translate Figma mockups into pixel-perfect interfaces.',
+    ],
+    tech: ['React', 'TypeScript', 'Tailwind', 'Storybook'],
+  },
+  {
+    id: 3,
+    role: 'Junior Web Developer',
+    company: 'Digital Roots Agency',
+    period: '2018 – 2020',
+    description: [
+      'Developed responsive websites and landing pages for 20+ clients in various industries.',
+      'Integrated third-party APIs including payment gateways, CRM systems, and email services.',
+      'Maintained and improved legacy PHP applications, migrating key systems to modern stack.',
+    ],
+    tech: ['JavaScript', 'Vue.js', 'PHP', 'MySQL'],
+  },
+];
